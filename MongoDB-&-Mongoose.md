@@ -31,11 +31,19 @@ const players = mongoose.Schema({
     schema(findById(id));
 ```
 [Moongoose () constructor & method](https://mongoosejs.com/docs/api/mongoose.html)
+
 [Schema() constructor & methods](https://mongoosejs.com/docs/api/schema.html)
+
 [Connection() database & methods](https://mongoosejs.com/docs/api/connection.html)
+
 [Document() methods](https://mongoosejs.com/docs/api/document.html)
+
 [Model() class & methods](https://mongoosejs.com/docs/api/model.html)
+
 [Query() constructor & methods](https://mongoosejs.com/docs/api/model.html)
+
 [Aggregate() constructor & methods](https://mongoosejs.com/docs/api/aggregate.html)
+
 [SchemaType() constructor & methods](https://mongoosejs.com/docs/api/schematype.html)
+
 [VirtualType() constructor & methods](https://mongoosejs.com/docs/api/virtualtype.html)
