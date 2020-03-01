@@ -1,0 +1,5 @@
+- Routes can managed in separate modules from the main server
+  - index.js - Entry point to the application
+  - server.js || app.js - Hub, exported server. Set routes
+  - models/categories.js - Data models and schemas
+  - routes/categories.js - Route and handler functions
