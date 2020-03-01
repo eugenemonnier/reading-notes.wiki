@@ -1,0 +1,46 @@
+## CRUD Operations
+- CREATE
+  - `app.post('/resource')
+- READ
+  - `app.get('/resource')
+- UPDATE
+  - `app.put('/resource/:id')
+- DESTROY
+  - `app.delete('/resource/:id')
+## Express Routing
+- event driven
+  - `app.CRUD('/route', (req, res) => {})
+  - Whenever a CRUD event occurs in the server, it will run the '/route'
+- Request Object
+ - 'req'
+ - '/:params'
+    - `app.CRUD('api/:param) = `req.params.param`
+ - Query Strings
+    - `http://server/route?thing=type` = `req.query.thing`
+- Response Object
+  - `res`
+  - Contains the data sent back to the client/browser
+  - Utilizes methods, such as `send()` & `status()` to format the output
+    - Sends headers
+      - Cookies
+      - Status codes
+
+## Express Middleware
+- prior to performing the function of the route, must go through the middleware function
+- receives `req`, res`, and `next`
+- Two types of middleware
+  - Application middleware
+    - Error handling
+    - Including additional routes
+    - Add defaults
+    - JSON, body, and form parsing
+  - Route middleware
+    - Specific to the route it is added to
+    - Often utilized by multiple routes
+      - Authorization
+      - Permissions
+- Benefits
+  - Logging
+  - Dynamic model loading
+  - Browser, location, user specific content
+  - Consistent data transition/modeling/preparation
